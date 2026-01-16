@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>鯤鵬国際株式会社</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+<meta name="keywords" content="Tutoring Responsive web template, Bootstrap Web Templates, Flat Web Templates, Andriod Compatible web template, 
+Smartphone Compatible web template, free webdesigns for Nokia, Samsung, LG, SonyErricsson, Motorola web design" />
+<script type="application/x-javascript"> addEventListener("load", function() { setTimeout(hideURLbar, 0); }, false); function hideURLbar(){ window.scrollTo(0,1); } </script>
+<link href="css/bootstrap.css" rel='stylesheet' type='text/css' />
+<link href="css/style.css" rel='stylesheet' type='text/css' />
+<script src="js/jquery.min.js"></script>
+<script src="js/bootstrap.js"></script>
+<link rel="icon" href="images/logo-2.png" type="image/png">
+<!---- start-smoth-scrolling---->
+<script type="text/javascript" src="js/move-top.js"></script>
+<script type="text/javascript" src="js/easing.js"></script>
+<script type="text/javascript">
+			jQuery(document).ready(function($) {
+				$(".scroll").click(function(event){		
+					event.preventDefault();
+					$('html,body').animate({scrollTop:$(this.hash).offset().top},1000);
+				});
+			});
+		</script>
+<!--start-smoth-scrolling-->
+</head>
+<body>
+	<!--start-header-->
+	<div class="header" id="home">
+		<nav class="navbar navbar-default">
+			<div class="container-fluid">
+			<!-- Brand and toggle get grouped for better mobile display -->
+			<div class="navbar-header">
+				<button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+				<span class="sr-only">Toggle navigation</span>
+				<span class="icon-bar"></span>
+				<span class="icon-bar"></span>
+				<span class="icon-bar"></span>
+				</button>
+				<a class="navbar-brand" href="index.html"><img src="images/fulllogo_transparent.png" alt="" /></a>
+			</div>
+			<!-- Collect the nav links, forms, and other content for toggling -->
+			<div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+				<ul class="nav navbar-nav">
+					<li class="active"><a href="index.html" class="hvr-bounce-to-top">ホーム <span class="sr-only">(current)</span></a></li>
+					<li><a href="about.html" class="hvr-bounce-to-top">会社情報</a></li>
+					<li><a href="services.html" class="hvr-bounce-to-top">事業内容</a></li>
+					<li><a href="typo.html" class="hvr-bounce-to-top">ソリューション</a></li>
+					<li><a href="contact.html" class="hvr-bounce-to-top">会社案内</a></li>
+				</ul>
+				<div class="clearfix"></div>
+			</div><!-- /.navbar-collapse -->
+			</div><!-- /.container-fluid -->
+		</nav>
+	</div>
+	<!--end-header-->
+	<!--start-what-->
+	<div class="services">
+		<div class="container">
+			<div class="services-top heading">
+				<h1>サービス分野</h1>
+			</div>
+			<div class="services-bottom">
+				<div class="col-md-4 services-left">
+					<style>
+						.fit-image {
+						  width: 100%; /* 默认宽度为100%，适应父容器 */
+						  height: auto; /* 保持图片比例 */
+						  object-fit: cover; /* 控制图片在容器中的显示方式 */
+						}
+					  
+						@media (min-width: 768px) {
+						  /* 针对大于768px宽度的设备（如平板和桌面浏览器） */
+						  .fit-image {
+							width: 300px; /* 设置固定宽度 */
+							height: 200px; /* 设置固定高度 */
+						  }
+						}
+					  </style>
+					<img src="images/ser1.jpg" alt="Example Image" class="fit-image">
+					<h4><span>01</span>アプリ開発</h4>
+					<p>IOS、Androidプラットフォーム向けのモバイルアプリを開発（Flutterを用いたクロスプラットフォーム開発を含む）</p>
+				</div>
+				<div class="col-md-4 services-left">
+					<style>
+						.fit-image {
+						  width: 100%; /* 默认宽度为100%，适应父容器 */
+						  height: auto; /* 保持图片比例 */
+						  object-fit: cover; /* 控制图片在容器中的显示方式 */
+						}
+					  
+						@media (min-width: 768px) {
+						  /* 针对大于768px宽度的设备（如平板和桌面浏览器） */
+						  .fit-image {
+							width: 300px; /* 设置固定宽度 */
+							height: 200px; /* 设置固定高度 */
+						  }
+						}
+					  </style>
+					<img src="images/ser2.jpg" alt="Example Image" class="fit-image">
+					<h4><span>02</span>システム開発</h4>
+					<p>企業向けWebアプリケーションおよび業務ソフトウェアの開発,WordPress等のプラットフォームを使用</p>
+				</div>
+				<div class="col-md-4 services-left">
+					<style>
+						.fit-image {
+						  width: 100%; /* 默认宽度为100%，适应父容器 */
+						  height: auto; /* 保持图片比例 */
+						  object-fit: cover; /* 控制图片在容器中的显示方式 */
+						}
+					  
+						@media (min-width: 768px) {
+						  /* 针对大于768px宽度的设备（如平板和桌面浏览器） */
+						  .fit-image {
+							width: 300px; /* 设置固定宽度 */
+							height: 200px; /* 设置固定高度 */
+						  }
+						}
+					  </style>
+					<img src="images/ser3.jpg" alt="Example Image" class="fit-image">
+					<h4><span>03</span>インフラ構築</h4>
+					<p>IT分野でサーバーやネットワーク、クラウド環境、セキュリティ対策などのIT基盤を設計・構築し、安定したシステム運用とデータ保護を実現します。</p>
+				</div>
+				<div class="clearfix"></div>
+			</div>
+		</div>
+	</div>
+	<!--end-what-->
+	<!--start-over-->
+	<div class="over">
+		<div class="container">
+			<div class="over-top heading">
+				<h2>サービス概要</h2>
+			</div>
+			<br>
+			<style>
+				.solution-container {
+				  display: flex;
+				  gap: 20px; /* 每个卡片之间的间距 */
+				  justify-content: space-around;
+				  flex-wrap: wrap;
+				}
+			  
+				.solution-card {
+				  background-color: #f5f5f5; /* 卡片背景颜色 */
+				  border-radius: 10px; /* 圆角 */
+				  width: 30%; /* 卡片宽度，可以根据需求调整 */
+				  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* 添加阴影效果 */
+				  padding: 20px;
+				  text-align: left; /* 左对齐文字 */
+				  box-sizing: border-box;
+				}
+			  
+				.solution-card img {
+				  width: 100%; /* 图片占满卡片宽度 */
+				  height: auto;
+				  border-radius: 10px 10px 0 0; /* 图片上方圆角 */
+				  object-fit: cover;
+				}
+			  
+				.solution-card h3 {
+				  margin-top: 15px;
+				  font-size: 18px;
+				  color: #333;
+				}
+			  
+				.solution-card p {
+				  font-size: 14px;
+				  color: #666;
+				  line-height: 1.6;
+				}
+			  
+				/* 在屏幕宽度较小的设备上调整布局 */
+				@media (max-width: 768px) {
+				  .solution-card {
+					width: 100%; /* 小屏幕上卡片占满宽度 */
+				  }
+				}
+			  </style>
+			  
+			  <div class="solution-container">
+				<div class="solution-card">
+				  <img src="images/ser7.jpg" alt="WeChat Solution Image">
+				  <h3>クラウドプラットフォーム管理</h3>
+				  <p>当社は、GCP（Google Cloud Platform）を基盤とした大規模データプラットフォームの構築、保守、最適化を支援します。データの収集、処理、分析、および可視化を行うためのインフラ構築や、大量データの効率的な管理・保存を可能にするデータベース設計が含まれます。</p>
+				</div>
+			  
+				<div class="solution-card">
+				  <img src="images/ser6.jpg" alt="Hybrid Cloud Solution Image">
+				  <h3>経営革新計画支援</h3>
+				  <p>当社は、中小企業に対しては、経営革新計画の申請をサポートするコンサルティングと支援サービスも提供しています。
+					これにより、中小企業が新たなビジネスモデルの開発や技術革新を実現し、事業拡大や競争力の向上を目指すことができます。専門的な知識と経験を活かして、計画策定から申請手続き、実施まで一貫してサポートし、スムーズなプロセスを実現します。</p>
+				</div>
+			  
+				<div class="solution-card">
+				  <img src="images/ser5.jpg" alt="AI Solution Image">
+				  <h3>IT人材派遣</h3>
+				  <p>当社は、企業の多様なITニーズに応じて、高度な専門知識を持つIT人材の派遣サービスを提供します。システム開発、インフラ構築、ネットワーク管理、セキュリティ対策、データベース運用、クラウドソリューションの設計・運用など、ITの各分野にわたるニーズに対応できる人材を選定・提供します。</p>
+				</div>
+			  </div>
+		</div>
+	</div>
+	<!--end-over-->
+	<!--start-footer-->
+	<div class="footer">
+		<div class="container">
+			<div class="footer-main">
+				<div class="col-md-4 footer-left">
+					<span class="glyphicon glyphicon-map-marker map-marker" aria-hidden="true"></span>
+					<p>KUN PENG GLOBAL, <span>301, 1-2-3 Naniwa Higashi, Naniwa-ku,</span> Osaka-shi, Osaka-fu, Japan.</p>
+				</div>
+				<div class="col-md-4 footer-left">
+					<span class="glyphicon glyphicon-phone map-marker" aria-hidden="true"></span>
+					<p>+81 03-6824-4596 <span>+81 080-9102-8569</span> </p>
+				</div>
+				<div class="col-md-4 footer-left">
+					<p>© 2024 KunPeng.All Rights Reserved. </p>
+				</div>
+				
+				<div class="clearfix"></div>
+			</div>
+		</div>
+		<script type="text/javascript">
+									$(document).ready(function() {
+										
+										
+										$().UItoTop({ easingType: 'easeOutQuart' });
+										
+									});
+								</script>
+		<a href="#home" id="toTop" class="scroll" style="display: block;"> <span id="toTopHover" style="opacity: 1;"> </span></a>
+	</div>
+	<!--end-footer-->
+</body>
+</html>
